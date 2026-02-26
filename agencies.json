@@ -1,8 +1,50 @@
 [
     {
-        "name" : "",
-        "persian_name" : "",
-        "url" : "",
-        "categories" : []
-    }
+        "name" : "ilna",
+        "persian_name" : "ایلنا",
+        "url" : "https://ilna.ir/",
+        "categories" : ["government", "reformist"]
+    },
+    {
+        "name" : "jamaran",
+        "persian_name" : "جماران",
+        "url" : "https://jamaran.news/",
+        "categories" : ["government", "reformist"]
+    },
+    {
+        "name" : "entekhab",
+        "persian_name" : "انتخاب",
+        "url" : "https://entekhab.ir/",
+        "categories" : ["government", "reformist"]
+    },
+    {
+        "name" : "sharg",
+        "persian_name" : "شرق",
+        "url" : "https://sharghdaily.com/",
+        "categories" : ["government", "reformist"]
+    },
+    {
+        "name" : "asriran",
+        "persian_name" : "عصرایران",
+        "url" : "https://asriran.com/",
+        "categories" : ["government", "reformist"]
+    },
+    {
+        "name" : "rouydad24",
+        "persian_name" : "رویداد۲۴",
+        "url" : "https://rouydad24.ir/",
+        "categories" : ["government", "reformist"]
+    },
+    {
+        "name" : "aftab",
+        "persian_name" : "آفتاب",
+        "url" : "https://aftabnews.ir/",
+        "categories" : ["government", "reformist"]
+    },
+    {
+        "name" : "etemad",
+        "persian_name" : "اعتماد",
+        "url" : "https://etemadonline.com/",
+        "categories" : ["government", "reformist"]
+    }    
 ]
