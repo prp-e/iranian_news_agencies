@@ -100,5 +100,35 @@
         "persian_name" : "جوان آنلاین",
         "url" : "https://javanonline.ir/",
         "categories" : ["government", "conservative"]
-    }    
+    },
+    {
+        "name" : "khabaronline",
+        "persian_name" : "خبرآنلاین",
+        "url" : "https://khabaronline.ir/",
+        "categories" : ["insdie iran", "independent"]
+    },
+     {
+        "name" : "fararu",
+        "persian_name" : "فرارو",
+        "url" : "https://fararu.com/",
+        "categories" : ["insdie iran", "independent"]
+    },
+     {
+        "name" : "shafaqna",
+        "persian_name" : "شفقنا",
+        "url" : "https://shafaqna.com/",
+        "categories" : ["insdie iran", "independent"]
+    },
+     {
+        "name" : "parsine",
+        "persian_name" : "پارسینه",
+        "url" : "https://parsine.com/",
+        "categories" : ["insdie iran", "independent"]
+    },
+     {
+        "name" : "khabarfoori",
+        "persian_name" : "خبرفوری",
+        "url" : "https://khabarfoori.com/",
+        "categories" : ["insdie iran", "independent"]
+    }
 ]
