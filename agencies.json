@@ -130,5 +130,35 @@
         "persian_name" : "خبرفوری",
         "url" : "https://khabarfoori.com/",
         "categories" : ["insdie iran", "independent"]
+    },
+    {
+        "name" : "isna",
+        "persian_name" : "ایسنا",
+        "url" : "https://isna.ir/",
+        "categories" : ["university"]
+    },
+    {
+        "name" : "SNN",
+        "persian_name" : "خبرگزاری دانشجو",
+        "url" : "https://snn.ir/",
+        "categories" : ["university"]
+    },
+    {
+        "name" : "ana",
+        "persian_name" : "آنا",
+        "url" : "https://ana.ir/",
+        "categories" : ["university"]
+    },
+    {
+        "name" : "sinapress",
+        "persian_name" : "سیناپرس",
+        "url" : "https://sinapress.ir/",
+        "categories" : ["university"]
+    },
+    {
+        "name" : "iqna",
+        "persian_name" : "ایکنا",
+        "url" : "https://iqna.ir/",
+        "categories" : ["university"]
     }
 ]
