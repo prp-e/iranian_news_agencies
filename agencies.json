@@ -304,5 +304,71 @@
         "persian_name": "رادیو رنگین‌کمان",
         "url": "https://radioranginkaman.org/",
         "categories": ["human rights", "lgbt"]
+    },
+    {
+        "name": "gil_khabar",
+        "persian_name": "گیل خبر",
+        "url": "https://gilkhabar.ir/",
+        "categories": ["ethnics", "gilaki"]
+    },
+    {
+        "name": "mazandnume",
+        "persian_name": "مازندنومه",
+        "url": "https://www.mazandnume.com/",
+        "categories": ["ethnics", "mazandarani"]
+    },
+    {
+        "name": "turkmen_news",
+        "persian_name": "ترکمن نیوز",
+        "url": "https://turkmensnews.com/",
+        "categories": ["ethnics", "turkmen"]
+    },
+    {
+        "name": "yafte_news",
+        "persian_name": "یافته (لرستان)",
+        "url": "https://yaftenews.ir/",
+        "categories": ["ethnics", "luri"]
+    },
+    {
+        "name": "qashqai_online",
+        "persian_name": "قشقایی آنلاین",
+        "url": "https://qashqaionline.ir/",
+        "categories": ["ethnics", "qashqai"]
+    },
+    {
+        "name": "ecoiran",
+        "persian_name": "اکوایران",
+        "url": "https://ecoiran.com/",
+        "categories": ["other"]
+    },
+    {
+        "name": "tejaratnews",
+        "persian_name": "تجارت‌نیوز",
+        "url": "https://tejaratnews.com/",
+        "categories": ["other"]
+    },
+    {
+        "name": "zoomit",
+        "persian_name": "زومیت",
+        "url": "https://www.zoomit.ir/",
+        "categories": ["other"]
+    },
+    {
+        "name": "digiato",
+        "persian_name": "دیجیاتو",
+        "url": "https://digiato.com/",
+        "categories": ["other"]
+    },
+    {
+        "name": "peivast",
+        "persian_name": "پیوست",
+        "url": "https://peivast.com/",
+        "categories": ["other"]
+    },
+    {
+        "name": "zistonline",
+        "persian_name": "زیست‌آنلاین",
+        "url": "https://www.zistonline.com/",
+        "categories": ["other"]
     }
 ]
