@@ -48,57 +48,57 @@
         "categories" : ["government", "reformist"]
     },
     {
-        "name" : "",
-        "persian_name" : "",
-        "url" : "",
+        "name" : "fars",
+        "persian_name" : "فارس",
+        "url" : "https://farsnews.ir/",
         "categories" : ["government", "conservative"]
     },
     {
-        "name" : "",
-        "persian_name" : "",
-        "url" : "",
+        "name" : "tasnim",
+        "persian_name" : "تسنیم",
+        "url" : "https://tasnimnews.com/",
         "categories" : ["government", "conservative"]
     },
     {
-        "name" : "",
-        "persian_name" : "",
-        "url" : "",
+        "name" : "mehr",
+        "persian_name" : "مهر",
+        "url" : "https://mehrnews.com/",
         "categories" : ["government", "conservative"]
     },
     {
-        "name" : "",
-        "persian_name" : "",
-        "url" : "",
+        "name" : "mashregh",
+        "persian_name" : "مشرق",
+        "url" : "https://mashreghnews.ir/",
         "categories" : ["government", "conservative"]
     },
     {
-        "name" : "",
-        "persian_name" : "",
-        "url" : "",
+        "name" : "raja",
+        "persian_name" : "رجا",
+        "url" : "https://rajanews.com/",
         "categories" : ["government", "conservative"]
     },
     {
-        "name" : "",
-        "persian_name" : "",
-        "url" : "",
+        "name" : "jahannews",
+        "persian_name" : "جهان نیوز",
+        "url" : "https://jahannews.com/",
         "categories" : ["government", "conservative"]
     },
     {
-        "name" : "",
-        "persian_name" : "",
-        "url" : "",
+        "name" : "tabnak",
+        "persian_name" : "تابناک",
+        "url" : "https://tabnak.ir/",
         "categories" : ["government", "conservative"]
     },
     {
-        "name" : "",
-        "persian_name" : "",
-        "url" : "",
+        "name" : "alef",
+        "persian_name" : "الف",
+        "url" : "https://alef.ir/",
         "categories" : ["government", "conservative"]
     },
     {
-        "name" : "",
-        "persian_name" : "",
-        "url" : "",
+        "name" : "javanonline",
+        "persian_name" : "جوان آنلاین",
+        "url" : "https://javanonline.ir/",
         "categories" : ["government", "conservative"]
     }    
 ]
